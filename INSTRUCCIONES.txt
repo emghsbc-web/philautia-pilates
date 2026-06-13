@@ -1,0 +1,73 @@
+========================================================
+  PHILAUTÍA PILATES — sitio web listo para publicar
+========================================================
+
+QUÉ ES
+------
+Una sola página web (index.html) con todo adentro: diseño,
+animaciones y la grilla de horarios interactiva. No necesita
+programas ni instalaciones. Funciona en cualquier hosting.
+
+
+CÓMO VERLO EN TU COMPUTADORA
+----------------------------
+Hacé doble clic en "index.html" y se abre en tu navegador.
+
+
+ANTES DE PUBLICAR — REVISÁ 3 COSAS
+----------------------------------
+Abrí index.html con el Bloc de notas (clic derecho → Abrir con)
+y usá Buscar y Reemplazar (Ctrl + H):
+
+1) NÚMERO DE WHATSAPP
+   Buscá:  5491122403246
+   Es el número que arma los botones de "Reservar".
+   Está formado a partir del teléfono público 11 2240-3246.
+   Si el WhatsApp del estudio es otro, reemplazalo por:
+   54 9 11 + número  (sin espacios ni guiones).
+
+2) GRILLA DE HORARIOS
+   Buscá la palabra:  GRILLA
+   Debajo están las clases de ejemplo de cada día.
+   Cambiá horarios, nombres y niveles por los reales.
+   Cada renglón de clase es un bloque <div class="class-row">.
+
+3) DIRECCIÓN Y HORARIOS DEL ESTUDIO
+   Buscá la palabra:  ATENCION
+   Revisá que la dirección y el horario de atención sean
+   los correctos.
+
+
+DATOS QUE USÉ (confirmá que estén bien)
+---------------------------------------
+- Dirección: Av. José María Moreno 242, Caballito
+- Teléfono:  11 2240-3246
+- Instagram: @philautia.pilates
+- Google:    5,0 estrellas · 94 reseñas
+- Disciplinas: Reformer, TRX, Springboard, Chair, Barre,
+               Mobility, Stretching
+
+OJO: la grilla de horarios y los planes (1, 2 veces y libre)
+son una propuesta de ejemplo. Cargá los reales antes de
+mostrar la página a clientes.
+
+
+CÓMO SUBIRLO A HOSTINGER
+------------------------
+1. Entrá al Administrador de Archivos de Hostinger.
+2. Abrí la carpeta public_html.
+3. Arrastrá AHÍ ADENTRO estos 3 archivos:
+      - index.html
+      - .htaccess
+      - (este INSTRUCCIONES.txt es opcional, podés no subirlo)
+4. Listo. Tu web queda online en tu dominio.
+
+NOTA: el archivo .htaccess hace que los cambios se vean al
+instante (sin que el navegador muestre una versión vieja).
+Si no aparece en tu carpeta, activá "mostrar archivos ocultos".
+
+
+¿NECESITÁS CAMBIOS?
+-------------------
+Colores, textos, fotos, sumar una segunda página, etc.
+Pedíselos a Claude y los hace.
